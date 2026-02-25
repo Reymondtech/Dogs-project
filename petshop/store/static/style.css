@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.hero {
+    background-image: url('/static/background/dog-bg.jpg');
+    background-size: cover;
+    padding: 120px 40px;
+    color: white;
+    text-align: center;
+}
+
+.pets {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.pet-card {
+    width: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.pet-card:hover {
+    transform: scale(1.05);
+}
+
+.pet-card img {
+    width: 100%;
+}
+
+.detail-container {
+    text-align: center;
+    padding: 40px;
+}
+
+.detail-img {
+    width: 400px;
+    border-radius: 10px;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.pets {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 40px;
+}
